@@ -1,0 +1,14 @@
+##---------------nvm commands
+
+nvm --version 
+    => to check the nvm version
+node --version 
+    => to check the node version
+node install (version) 
+    => to install a node version
+nvm use (version) 
+    => to use that version
+nvm list 
+    => to list out the node version
+npm start 
+    => to run the project    
