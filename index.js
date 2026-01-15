@@ -2,8 +2,13 @@ import express from 'express'
 //importing the express method----is happening from the above 
 let app = express()
 
-app.get("/",() =>{
-    console.log("made a get request")
+
+//saying the framework to what to do when there's a get request 
+app.get("/",
+    (req,res) =>{
+        res.json({
+            message:"response to the get request"
+        })
 })
 
 
