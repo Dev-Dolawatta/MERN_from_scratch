@@ -12,6 +12,8 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "express": "^5.2.1"
+    "body": "^5.1.0",
+    "express": "^5.2.1",
+    "parser": "^0.1.4"
   }
 }

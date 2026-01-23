@@ -1,6 +1,10 @@
 import express from 'express'
+import bodyParser from 'body-parser'
 //importing the express method----is happening from the above 
 let app = express()
+
+//body parser
+app.use(bodyParser.json())
 
 
 //saying the framework to what to do when there's a get request 
@@ -9,6 +13,11 @@ app.get("/",
         res.json({
             message:"response to the get request"
         })
+})
+
+app.post("/",(req,res) =>{
+    console.log(req.body)//gives error as undefined after body parser it doesnt give any errors as undefined
+    
 })
 
 
