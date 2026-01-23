@@ -17,7 +17,7 @@ app.get("/",
 
 app.post("/",(req,res) =>{
     console.log(req.body)//gives error as undefined after body parser it doesnt give any errors as undefined
-    
+    console.log(req.body.name)
 })
 
 
