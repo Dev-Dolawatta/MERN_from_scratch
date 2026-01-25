@@ -6,8 +6,10 @@ let app = express()
 //body parser
 app.use(bodyParser.json())
 
-//db url for now 
-//mongodb+srv://admin:1234@cluster0.ywdwint.mongodb.net/?appName=Cluster0
+//mongoose
+mongoose.connect("mongodb+srv://admin:1234@cluster0.ywdwint.mongodb.net/?appName=Cluster0").then(()=>{
+    console.log("connected to the database")
+})
 
 
 //saying the framework to what to do when there's a get request 
