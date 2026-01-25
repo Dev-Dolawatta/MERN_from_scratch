@@ -28,7 +28,7 @@ app.post("/",(req,res) =>{
     console.log(req.body)//gives error as undefined after body parser it doesnt give any errors as undefined
     // console.log(req.body.name)
 
-    //making a schema 
+    //making a schema =>tell the structure of the data(how the data is looked like)
     const studentSchema = mongoose.Schema(
         {
             name:String,
@@ -36,6 +36,7 @@ app.post("/",(req,res) =>{
             address:String
         }
     )
+    const Student = mongoose.model("students",studentSchema)
 })
 
 
