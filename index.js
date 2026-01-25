@@ -1,5 +1,6 @@
 import express from 'express'
 import bodyParser from 'body-parser'
+import mongoose, { Mongoose } from 'mongoose'
 //importing the express method----is happening from the above 
 let app = express()
 
@@ -9,6 +10,9 @@ app.use(bodyParser.json())
 //mongoose
 mongoose.connect("mongodb+srv://admin:1234@cluster0.ywdwint.mongodb.net/?appName=Cluster0").then(()=>{
     console.log("connected to the database")
+})
+.catch(() =>{
+    console.log("database connection failed ")
 })
 
 
@@ -22,7 +26,16 @@ app.get("/",
 
 app.post("/",(req,res) =>{
     console.log(req.body)//gives error as undefined after body parser it doesnt give any errors as undefined
-    console.log(req.body.name)
+    // console.log(req.body.name)
+
+    //making a schema 
+    const studentSchema = mongoose.Schema(
+        {
+            name:String,
+            age:Number,
+            address:String
+        }
+    )
 })
 
 
